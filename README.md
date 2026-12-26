@@ -1,7 +1,7 @@
 # ContextPrism 💎
 
 <p align="center">
-  <b>Cut Enterprise AI Bills by 80% with Intelligent Context Compression & Token FinOps.</b>
+  <b>Cut Enterprise AI Token Counts by ~35% (measured on bundled samples) with Intelligent Context Compression & Token FinOps.</b>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://harshit.buzz/ContextPrism"><img src="https://img.shields.io/badge/Live_Demo-Interactive_Studio-0284c7.svg?logo=googlechrome&logoColor=white" alt="Live Demo"></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License MIT"></a>
-  <a href="#cost-savings"><img src="https://img.shields.io/badge/Cost_Reduction-Up_to_90%25-emerald.svg" alt="Cost Reduction"></a>
+  <a href="#cost-savings"><img src="https://img.shields.io/badge/Token_Reduction-~35%25_measured-emerald.svg" alt="Token Reduction"></a>
   <a href="#3-golden-rules"><img src="https://img.shields.io/badge/Architecture-3_Golden_Rules-orange.svg" alt="3 Golden Rules"></a>
   <a href="#typescript"><img src="https://img.shields.io/badge/TypeScript-Ready-3178C6.svg?logo=typescript&logoColor=white" alt="TypeScript"></a>
   <a href="#python"><img src="https://img.shields.io/badge/Python-AST_Pruner-3776AB.svg?logo=python&logoColor=white" alt="Python AST"></a>
@@ -58,7 +58,7 @@ Enterprises gave coding agents (Claude Code, Cursor, AntiGravity, Copilot) to hu
     └─────────────────────────────────────────────────────────────┘
                                    │
                                    ▼
-          [ Optimized Execution: Up to 90% Cost Reduction ]
+          [ Optimized Execution: ~35% Token Reduction (measured) ]
 ```
 
 1. **Match the Model to the Task (Rule 1):** Route simple classification and formatting to micro-models (\$0.25/M tokens). Reserve frontier models (\$3.00-\$15.00/M tokens) strictly for complex multi-step reasoning.
