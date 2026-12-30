@@ -34,7 +34,7 @@ export const App: React.FC = () => {
           <div className="hidden sm:flex items-center gap-2 text-xs text-slate-500">
             <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
             <span className="font-medium text-slate-700">3 Golden Rules Active</span>
-            <span>• Slashing AI API Costs by 90%</span>
+            <span>• ~35.3% AST reduction (measured)</span>
           </div>
         </div>
 

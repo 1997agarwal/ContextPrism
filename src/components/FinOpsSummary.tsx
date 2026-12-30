@@ -21,7 +21,7 @@ export const FinOpsSummary: React.FC<{ onOpenCalculator?: () => void }> = ({ onO
         <div>
           <div className="text-2xl font-black text-slate-900">{initialSummary.totalDollarSavings}</div>
           <p className="text-[11px] text-emerald-600 font-semibold mt-1 flex items-center justify-between">
-            <span>+84.2% cost reduction</span>
+            <span>Illustrative team savings</span>
             {onOpenCalculator && <span className="text-[10px] text-sky-600 font-bold hover:underline">Calculate ROI →</span>}
           </p>
         </div>
@@ -38,7 +38,7 @@ export const FinOpsSummary: React.FC<{ onOpenCalculator?: () => void }> = ({ onO
         <div>
           <div className="text-2xl font-black text-slate-900">{initialSummary.averageTokenReduction}</div>
           <p className="text-[11px] text-slate-500 font-medium mt-1">
-            {initialSummary.totalTokensSaved} tokens stripped
+            Measured on 4 bundled samples
           </p>
         </div>
       </div>

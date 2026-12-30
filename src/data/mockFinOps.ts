@@ -52,7 +52,7 @@ export class StripePaymentService {
 export const initialSummary = {
   totalTokensSaved: '14,250,000',
   totalDollarSavings: '$2,137.50',
-  averageTokenReduction: '83.4%',
+  averageTokenReduction: '35.3%',
   cacheHitRate: '42.8%',
   monthlyBudgetUsage: '$412.00 / $2,500.00'
 };
