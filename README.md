@@ -51,7 +51,8 @@ Enterprises gave coding agents (Claude Code, Cursor, AntiGravity, Copilot) to hu
     │  Rule 3: AST Context Compression (TypeScript & Python)      │
     │  • Strips internal function bodies & dead dependencies      │
     │  • Preserves docstrings, parameter signatures & type hints  │
-    │  • Reduces 120,000 tokens ──► 18,000 tokens (-85%)         │
+    │  • Reduces code tokens up to ~80% on AST body pruning       │
+    │  • ~35% overall token reduction measured on bundled samples │
     ├─────────────────────────────────────────────────────────────┤
     │  Budget Circuit Breaker                                     │
     │  • Enforces per-task / per-user spend ceilings              │
@@ -63,7 +64,7 @@ Enterprises gave coding agents (Claude Code, Cursor, AntiGravity, Copilot) to hu
 
 1. **Match the Model to the Task (Rule 1):** Route simple classification and formatting to micro-models (\$0.25/M tokens). Reserve frontier models (\$3.00-\$15.00/M tokens) strictly for complex multi-step reasoning.
 2. **Cache Everything You Can (Rule 2):** If 100 developers or automated agents inspect the same codebase segment, call the API once. Return cached responses 99 more times for \$0.
-3. **AST Context Compression (Rule 3):** Parse source code using Abstract Syntax Trees across **TypeScript** and **Python (`.py`)**. Preserve exported interfaces, signatures, type hints, dataclasses, and full docstrings while stripping internal function and method bodies (-80% token reduction).
+3. **AST Context Compression (Rule 3):** Parse source code using Abstract Syntax Trees across **TypeScript** and **Python (`.py`)**. Preserve exported interfaces, signatures, type hints, dataclasses, and full docstrings while stripping internal function and method bodies (measured at ~35% overall token reduction on bundled samples; higher on body-heavy files).
 
 ---
 
@@ -193,7 +194,7 @@ ContextPrism/
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-181717?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1997agarwal)
 [![X](https://img.shields.io/badge/X-Follow_%401997agarwal-181717?style=flat-square&logo=x&logoColor=white)](https://x.com/1997agarwal)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_Repos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/1997agarwal)
-[![Email](https://img.shields.io/badge/Email-Get_in_Touch-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:agarwal.harshit97@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Get_in_Touch-181717?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@harshit.buzz)
 
 - **GitHub:** [@1997agarwal](https://github.com/1997agarwal)  
 - **LinkedIn:** [1997agarwal](https://www.linkedin.com/in/1997agarwal)  
