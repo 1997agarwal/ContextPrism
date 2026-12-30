@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://contextprism.harshit.buzz"><img src="https://img.shields.io/badge/Live_Demo-Interactive_Studio-0284c7.svg?logo=googlechrome&logoColor=white" alt="Live Demo"></a>
   <a href="#license"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License MIT"></a>
   <a href="#cost-savings"><img src="https://img.shields.io/badge/Token_Reduction-~35%25_measured-emerald.svg" alt="Token Reduction"></a>
   <a href="#3-golden-rules"><img src="https://img.shields.io/badge/Architecture-3_Golden_Rules-orange.svg" alt="3 Golden Rules"></a>
@@ -17,6 +16,10 @@
   <a href="#python"><img src="https://img.shields.io/badge/Python-AST_Pruner-3776AB.svg?logo=python&logoColor=white" alt="Python AST"></a>
   <a href="#finops-calculator"><img src="https://img.shields.io/badge/Token_FinOps-ROI_Calculator-10B981.svg" alt="Token FinOps ROI Calculator"></a>
   <a href="SPECIFICATION.md"><img src="https://img.shields.io/badge/PRD_Spec-Complete_v0.1-purple.svg" alt="PRD Spec"></a>
+</p>
+
+<p align="center">
+  <img src="./docs/screenshots/preview.png" alt="ContextPrism live FinOps Studio preview" width="880" />
 </p>
 
 ---
@@ -51,8 +54,8 @@ Enterprises gave coding agents (Claude Code, Cursor, AntiGravity, Copilot) to hu
     │  Rule 3: AST Context Compression (TypeScript & Python)      │
     │  • Strips internal function bodies & dead dependencies      │
     │  • Preserves docstrings, parameter signatures & type hints  │
-    │  • Reduces code tokens up to ~80% on AST body pruning       │
-    │  • ~35% overall token reduction measured on bundled samples │
+    │  • 35.3% overall token reduction measured (npm run bench)   │
+    │  • Up to 44.7% on body-heavy bundled TS/Python samples      │
     ├─────────────────────────────────────────────────────────────┤
     │  Budget Circuit Breaker                                     │
     │  • Enforces per-task / per-user spend ceilings              │
@@ -73,7 +76,7 @@ Enterprises gave coding agents (Claude Code, Cursor, AntiGravity, Copilot) to hu
 ContextPrism's core pruner strips internal method bodies while strictly retaining architectural context for downstream LLMs:
 
 ```python
-# ContextPrism Packed Output (Feeds LLMs with 80% fewer tokens)
+# ContextPrism Packed Output (strips internal logic, preserves signatures & docstrings)
 class EnterpriseStripeService:
     """Enterprise Stripe payment processor with audit trail & dispute mitigation."""
 
@@ -113,14 +116,19 @@ Built into the Web Studio for Engineering Managers, Directors, and CFOs to model
 
 ---
 
-## 📊 Token & Cost Impact Benchmark
+## 📊 Measured Compression Benchmark (`npm run bench`)
 
-| Workflow | Raw LLM Tokens | ContextPrism Packed | Token Savings | Cost per 1,000 Queries |
-|---|---|---|---|---|
-| **Python FastAPI Backend** | 125,000 tokens | 22,100 tokens | **-82.3%** | \$1,875 $\to$ **\$331.50** |
-| **Full TS Repo Feature Planning** | 148,000 tokens | 21,500 tokens | **-85.4%** | \$2,220 $\to$ **\$322.50** |
-| **Bug Investigation / Tracing** | 82,000 tokens | 14,800 tokens | **-81.9%** | \$1,230 $\to$ **\$222.00** |
-| **Repeated CI/CD Prompt Runs** | 45,000 tokens | 0 tokens (Cache Hit) | **-100%** | \$675 $\to$ **\$0.00** |
+Verified with `node --experimental-strip-types scripts/bench-compression.mjs` on the 4 bundled sample files:
+
+| Sample File | Language | Original Tokens | Compressed Tokens | Reduction |
+|---|---|---:|---:|---:|
+| `sampleTypeScriptFile` | TypeScript | 397 | 228 | **-42.6%** |
+| `samplePythonFile` | Python | 1,222 | 676 | **-44.7%** |
+| `sampleLangChainFile` | Python | 403 | 314 | **-22.1%** |
+| `sampleNextActionFile` | TypeScript | 254 | 254 | **0.0%** |
+| **Total (4 bundled samples)** | — | **2,276** | **1,472** | **-35.3%** |
+
+> *Note: Real-world savings depend on file structure (body-heavy files compress more; declarative/type-only files compress less). Combining AST compression with task-aware routing and exact/semantic caching compounds total API cost reductions.*
 
 ---
 
